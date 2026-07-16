@@ -87,62 +87,7 @@ Developed an interactive Financial Analysis Dashboard using Microsoft Power BI t
 ### Dashboard Preview
 
 📸 *(Upload your dashboard screenshot here.)*
-## 📊 Tata Motors Financial Analysis Dashboard | Power BI
 
-### 📌 Project Overview
-
-Developed an interactive **Financial Analysis Dashboard** for Tata Motors using **Power BI** by analyzing financial statements from **FY2023–FY2025**. The dashboard provides a comprehensive view of the company's financial performance through KPIs, trend analysis, balance sheet insights, cash flow analysis, and financial ratios. It is designed to support business decision-making with clear and interactive visualizations.
-
-### 🛠 Tools & Technologies
-
-- Microsoft Power BI
-- Power Query
-- DAX
-- Microsoft Excel
-- Data Visualization
-
-### ✨ Key Features
-
-- Interactive Year Slicer (FY2023–FY2025)
-- Revenue KPI
-- Net Profit KPI
-- Total Assets KPI
-- Total Equity KPI
-- Operating Cash Flow KPI
-- Current Ratio KPI
-- Revenue Trend Analysis
-- Net Profit Trend Analysis
-- Assets vs Equity Comparison
-- Operating Cash Flow Trend
-- Executive Summary
-- Business Insights
-- Investment Recommendation
-- Professional Executive Dashboard Layout
-
-### 📈 Business Insights
-
-- Revenue showed consistent growth across the financial years.
-- Net Profit improved, indicating better operational efficiency.
-- Total Assets and Equity strengthened over the analysis period.
-- Positive Operating Cash Flow reflects healthy business operations.
-- The company maintained a satisfactory liquidity position through its Current Ratio.
-
-### 🎯 Investment Recommendation
-
-**Recommendation: BUY**
-
-Based on the financial analysis, Tata Motors demonstrates strong revenue growth, improving profitability, healthy operating cash flow, and a solid financial position, making it a favorable long-term investment opportunity.
-
-### 📸 Dashboard Preview
-
-(Upload your Dashboard Screenshot here.)
-
-### 📂 Project Files
-
-- Tata_Motors_Financial_Analysis.pbix
-- Tata_Motors_Dataset.xlsx
-- Dashboard_Screenshot.png
-- Executive_Report.pdf (Optional)
 ---
 
 ## 📊 Financial Modeling – Tata Motors (FY2023–FY2025)
